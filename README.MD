@@ -12,7 +12,7 @@ Este repositório é uma coleção pessoal de scripts, utilitários e funções 
 
 \### 1. Processamento de Dados
 
-&#x20;```ler\_arquivos\_grandes.py``` Um script que utiliza Generators (```yield```) para ler arquivos CSV gigantescos (Lazy Evaluation) sem estourar a memória RAM. Conta as ocorrências de uma coluna específica.
+&#x20;```ler\_arquivos\_grandes.py``` Um script que utiliza Generators (```yield```) para ler arquivos CSV gigantescos (Lazy Evaluation) sem estourar a memória RAM. 
 
 
 
