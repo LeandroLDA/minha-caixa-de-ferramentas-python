@@ -12,11 +12,11 @@ Este repositório é uma coleção pessoal de scripts, utilitários e funções 
 
 \### 1. Processamento de Dados
 
-&#x20;```ler\_arquivos\_grandes.py``` Um script que utiliza Generators (```yield```) para ler arquivos CSV gigantescos (Lazy Evaluation) sem estourar a memória RAM. 
+&#x20;```ler\_arquivos\_grandes.py```  Um script que utiliza Generators (```yield```) para ler arquivos CSV gigantescos (Lazy Evaluation) sem estourar a memória RAM. 
 
 
 
 \### 3. ⚙️ Pipelines de Dados
 
-\* \*\*Em breve...\*\*: Fluxos automatizados (ETL) que conectam coleta, transformação e preparação de dados de ponta a ponta, garantindo reprodutibilidade e escalabilidade nas análises.
+&#x20;\*\*Em breve...\*\*: Fluxos automatizados (ETL) que conectam coleta, transformação e preparação de dados de ponta a ponta, garantindo reprodutibilidade e escalabilidade nas análises.
 
